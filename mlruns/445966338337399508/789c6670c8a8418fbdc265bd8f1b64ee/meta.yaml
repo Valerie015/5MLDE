@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/445966338337399508/789c6670c8a8418fbdc265bd8f1b64ee/artifacts
+end_time: 1763639545081
+entry_point_name: ''
+experiment_id: '445966338337399508'
+lifecycle_stage: active
+run_id: 789c6670c8a8418fbdc265bd8f1b64ee
+run_name: zealous-asp-623
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763639542399
+status: 3
+tags: []
+user_id: root

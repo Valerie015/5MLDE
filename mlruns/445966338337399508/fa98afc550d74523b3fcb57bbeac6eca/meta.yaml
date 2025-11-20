@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/445966338337399508/fa98afc550d74523b3fcb57bbeac6eca/artifacts
+end_time: 1763640287337
+entry_point_name: ''
+experiment_id: '445966338337399508'
+lifecycle_stage: active
+run_id: fa98afc550d74523b3fcb57bbeac6eca
+run_name: delicate-whale-241
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763640284713
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,31 @@
+version: "3.8"
+services:
+  mlflow:
+    build: .
+    container_name: mlflow
+    volumes:
+      - ./mlruns:/app/mlruns
+      - ./data:/app/data
+    ports:
+      - "5000:5000"
+    command: mlflow ui --host 0.0.0.0 --port 5000
+
+  prefect:
+    build: .
+    container_name: prefect
+    volumes:
+      - ./src:/app/src
+      - ./mlruns:/app/mlruns
+    ports:
+      - "4200:4200"
+    command: prefect server start --host 0.0.0.0 --port 4200
+
+  api:
+    build: .
+    container_name: heart_attack_api
+    volumes:
+      - ./src:/app/src
+      - ./mlruns:/app/mlruns
+    ports:
+      - "8000:8000"
+    command: python src/deployment_utils.py
