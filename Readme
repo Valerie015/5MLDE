@@ -1,0 +1,8 @@
+## Dans le terminale faire attention au chemin et faire 
+
+docker compose up --build
+docker compose run --rm prefect python src/main.py
+docker compose restart api
+
+## Pour tester l'api
+Lancer le teste.py

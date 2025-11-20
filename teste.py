@@ -21,7 +21,7 @@ patients = [
         "thal": 1
     },
     {
-        "age": 58,
+        "age": 20,
         "sex": 0,
         "cp": 2,
         "trestbps": 120,
@@ -35,12 +35,15 @@ patients = [
         "ca": 1,
         "thal": 2
     }
+
 ]
 
 # Boucle sur tous les patients et envoie la requête POST
 for i, patient in enumerate(patients, start=1):
     response = requests.post(url, json=patient)
     if response.status_code == 200:
-        print(f"Patient {i} → prédiction : {response.json()['prediction']}")
+        result = response.json()
+        prediction = result['prediction']
+        print(f"Patient {i} → prédiction : {prediction}")
     else:
         print(f"Patient {i} → erreur : {response.status_code}, {response.json()}")
