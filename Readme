@@ -6,3 +6,5 @@ docker compose restart api
 
 ## Pour tester l'api
 Lancer le teste.py
+
+## Si il y a un probleme crée le dossier "mlruns" dans le main.
